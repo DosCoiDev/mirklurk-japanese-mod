@@ -1,0 +1,28 @@
+Mirklurk: Every Step Matters 日本語化MOD 0.1.0-beta
+
+ゲーム本体・原作の文章・固有名詞・画像等の権利は各権利者に帰属します。
+本パッケージは非公式です。原本の実行ファイルやdata.winは含みません。
+
+日本語翻訳と独自の導入・復元・表示修正・生成スクリプトについて、
+このMODの保守、改変、無料再配布を許諾します。
+この記述は原作の権利や、以下の第三者ライセンスを変更するものではありません。
+独自スクリプトの利用条件はlicenses\mod-scripts-MIT.txtにも記載しています。
+
+フォント：Fusion Pixel Font / TakWolf
+日本語用12px proportional、公式リリース2026.11.10
+https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10
+SIL Open Font License 1.1
+本MODでは必要文字をビットマップ化し、ゼロ幅の内部区切りを追加しています。
+元のTTF自体は同梱していません。
+フォント画像、グリフ表、および差分に含まれるフォント部分はOFL 1.1です。
+構成フォントのArk Pixel、Cubic 11、Galmuriの通知も同梱しています。
+
+差分ツール：xdelta3 3.2.2 / Joshua MacDonald
+Copyright 2016 Joshua MacDonald
+https://github.com/jmacd/xdelta/releases/tag/v3.2.2
+Apache License 2.0。公式Windows x86_64バイナリを無改変で同梱しています。
+組み込み依存：XZ/liblzma 5.8.3（0BSD）、BLAKE3 1.8.5（同梱原文参照）。
+
+開発に使用：UndertaleModTool CLI 0.9.2.0（配布物には含みません）
+https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.9.2.0
+フォント画像生成にPillow、文字収録検査にfontToolsを使用（いずれも同梱しません）。

@@ -1,0 +1,14 @@
+{
+  "Fonts": 5,
+  "Name": "fnt_gui_chinese",
+  "Display": "Fusion Pixel 12px Proportional JA",
+  "Count": 1298,
+  "Missing": 0,
+  "EmSize": 10.0,
+  "Ascender": 13,
+  "AscenderOffset": 0,
+  "TextureWidth": 1024,
+  "TextureHeight": 512,
+  "MaxGlyphBottom": 355,
+  "MaxGlyphRight": 1022
+}

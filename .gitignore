@@ -1,0 +1,13 @@
+# Never commit original game data, saves, local backups, or reverse-engineering dumps.
+/work/
+/outputs/
+/.mirklurk-ja/
+**/Saves/
+**/data.win
+**/Mirklurk.exe
+**/Player.save
+**/Settings.ini
+**/options.ini
+**/steam_appid.txt
+**/*.log
+**/__pycache__/

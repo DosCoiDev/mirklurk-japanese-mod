@@ -1,0 +1,59 @@
+{
+  "game": "Mirklurk: Every Step Matters",
+  "gameVersion": "1.0.1.5",
+  "modVersion": "0.1.0-beta",
+  "sourceSha256": "262a5d80a360e5020284ae0ecf87dc87513116e34b6ee801497fbe00ef2a0e71",
+  "targetSha256": "ff37953ba110373fa275839b7f35b3fb45d1a4fa038f1bed198ea2d8a9efb724",
+  "languages": [
+    {
+      "path": "Languages/Chinese/Bestiary.ini",
+      "sha256": "b42b23183537423e3ec150b129f0e85298caf7039cedf78cc11518c2bcf6a1d8"
+    },
+    {
+      "path": "Languages/Chinese/Items.ini",
+      "sha256": "63094c6f5b6fd537c1eb00cdafc54d4a13393efa55d67bdda3b5a9c237769332"
+    },
+    {
+      "path": "Languages/Chinese/Keys.ini",
+      "sha256": "be68e6e60d69407430938b06087ba8d14c9b0857ac4f8bcccb0ebb5b736c466a"
+    },
+    {
+      "path": "Languages/Chinese/Nature.ini",
+      "sha256": "e9ba6ec2928e880ab1a818ef573e7e307ac927a92c8a788119f96255257c5a1f"
+    },
+    {
+      "path": "Languages/Chinese/UI.ini",
+      "sha256": "9ab974827366f7a36de81f10b73cc85b3db0ef4a4a1e067fdbe67c6da2eecad8"
+    }
+  ],
+  "payload": [
+    {
+      "path": "Languages/Chinese/Bestiary.ini",
+      "sha256": "b42b23183537423e3ec150b129f0e85298caf7039cedf78cc11518c2bcf6a1d8"
+    },
+    {
+      "path": "Languages/Chinese/Items.ini",
+      "sha256": "63094c6f5b6fd537c1eb00cdafc54d4a13393efa55d67bdda3b5a9c237769332"
+    },
+    {
+      "path": "Languages/Chinese/Keys.ini",
+      "sha256": "be68e6e60d69407430938b06087ba8d14c9b0857ac4f8bcccb0ebb5b736c466a"
+    },
+    {
+      "path": "Languages/Chinese/Nature.ini",
+      "sha256": "e9ba6ec2928e880ab1a818ef573e7e307ac927a92c8a788119f96255257c5a1f"
+    },
+    {
+      "path": "Languages/Chinese/UI.ini",
+      "sha256": "9ab974827366f7a36de81f10b73cc85b3db0ef4a4a1e067fdbe67c6da2eecad8"
+    },
+    {
+      "path": "patch/data.win.xdelta",
+      "sha256": "7df2c3af7d383955c70795bd03d6dda0678a42453b5d1c56aa40ac77f76fc803"
+    },
+    {
+      "path": "tools/xdelta3.exe",
+      "sha256": "732980d52f9220dc81817ccdd0c295eadce8a0048a24c2a771a73f791ac824e9"
+    }
+  ]
+}

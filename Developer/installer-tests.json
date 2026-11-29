@@ -1,0 +1,32 @@
+[
+  {
+    "check": "Apply on clean fixture (Windows PowerShell 5.1)",
+    "result": "pass",
+    "details": "Target data.win and all 5 INIs match expected SHA256; only Language setting changed."
+  },
+  {
+    "check": "Repeat apply",
+    "result": "pass",
+    "details": "All installed hashes unchanged; original backup not overwritten."
+  },
+  {
+    "check": "Corrupt backup refusal",
+    "result": "pass",
+    "details": "Restore rejected damaged backup before changing any target file."
+  },
+  {
+    "check": "Restore exact originals",
+    "result": "pass",
+    "details": "data.win, 5 original Chinese INIs, and Settings.ini restored byte-for-byte."
+  },
+  {
+    "check": "Different game version refusal",
+    "result": "pass",
+    "details": "One-byte data.win change rejected before creating a backup or modifying target files."
+  },
+  {
+    "check": "Corrupt release refusal",
+    "result": "pass",
+    "details": "Payload checksum error stopped installation before changes."
+  }
+]

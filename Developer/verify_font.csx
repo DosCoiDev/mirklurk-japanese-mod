@@ -1,0 +1,12 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Newtonsoft.Json;
+var font=Data.Fonts.Single(f=>f.Name.Content=="fnt_gui_chinese");
+var chars=new HashSet<char>();
+foreach(var path in Directory.GetFiles("work/assets/Languages/Chinese","*.ini")) foreach(var c in File.ReadAllText(path)) if(c!='\r'&&c!='\n') chars.Add(c);
+var missing=chars.Where(c=>!font.Glyphs.Any(g=>g.Character==c)).ToArray();
+if(missing.Length>0) throw new Exception("Missing characters: "+new string(missing));
+File.WriteAllText("work/analysis/patched-font.json",JsonConvert.SerializeObject(new {Fonts=Data.Fonts.Count,Name=font.Name.Content,Display=font.DisplayName.Content,Count=font.Glyphs.Count,Missing=missing.Length,font.EmSize,font.Ascender,font.AscenderOffset,TextureWidth=font.Texture.SourceWidth,TextureHeight=font.Texture.SourceHeight,MaxGlyphBottom=font.Glyphs.Max(g=>g.SourceY+g.SourceHeight),MaxGlyphRight=font.Glyphs.Max(g=>g.SourceX+g.SourceWidth)},Formatting.Indented));
+ScriptMessage("Reload and glyph coverage verification passed");

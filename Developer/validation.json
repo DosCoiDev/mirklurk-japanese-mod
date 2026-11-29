@@ -1,0 +1,44 @@
+{
+  "Bestiary.ini": {
+    "entries": 199,
+    "sha256": "b42b23183537423e3ec150b129f0e85298caf7039cedf78cc11518c2bcf6a1d8",
+    "CRLF": 216,
+    "BOM": false
+  },
+  "Items.ini": {
+    "entries": 416,
+    "sha256": "63094c6f5b6fd537c1eb00cdafc54d4a13393efa55d67bdda3b5a9c237769332",
+    "CRLF": 421,
+    "BOM": false
+  },
+  "Keys.ini": {
+    "entries": 11,
+    "sha256": "be68e6e60d69407430938b06087ba8d14c9b0857ac4f8bcccb0ebb5b736c466a",
+    "CRLF": 12,
+    "BOM": false
+  },
+  "Nature.ini": {
+    "entries": 16,
+    "sha256": "e9ba6ec2928e880ab1a818ef573e7e307ac927a92c8a788119f96255257c5a1f",
+    "CRLF": 17,
+    "BOM": false
+  },
+  "UI.ini": {
+    "entries": 540,
+    "sha256": "9ab974827366f7a36de81f10b73cc85b3db0ef4a4a1e067fdbe67c6da2eecad8",
+    "CRLF": 577,
+    "BOM": false
+  },
+  "font": {
+    "name": "Fusion Pixel 12px Proportional JA",
+    "version": "2026.11.10",
+    "glyphs": 1298,
+    "missing": [],
+    "atlas": [
+      1024,
+      512
+    ],
+    "cellHeight": 15,
+    "thinSpaceAdvance": 0
+  }
+}
