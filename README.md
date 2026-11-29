@@ -79,3 +79,41 @@ Windows / Steam版 **v1.0.1.5** 向けの非公式日本語化MODです。現在
 Unofficial Japanese translation and pixel-font patch for **Mirklurk: Every Step Matters, Windows/Steam v1.0.1.5**. Uses the **Chinese language slot**. Includes 1,182 translated entries, Japanese glyphs, wrapping/layout fixes, a binary delta patch, and backup/restore scripts. Download the packaged ZIP from Releases; exit the game, extract the ZIP, and run `Apply.cmd`. Run `Restore.cmd` to undo it.
 
 This is a beta with early-game testing, not a complete playthrough certification. Most translation text and custom code were generated with OpenAI Codex/ChatGPT and tested with user feedback. Font shapes come from the existing OFL-licensed Fusion Pixel Font. No original game binaries are distributed.
+
+## DosCoiDev ASCII Logo
+```
+                                      ###################
+                                  ######                #####
+                                ####       #########        ####
+                              ###      ##################      ###
+                            ###      ######################      ###
+                           ##      #########################      ###
+                          ##       ##########################       ##
+                         ##       # ####    #######     ######       ##
+                        ##        ####   ##    ##   #     ## #       ###
+                        ##        # ##        ####       #####        ##
+                        #####      ##########################      #####
+                         #####     ##########################     #####
+                       ###       ##   ####################   #        ##
+                        ##     ####   ####################  #####     ##
+                        ###  ######## ## ############## ## ########  ##
+                         ## # #########  ##############  ## ######## ##
+                          ## #########   #           ##  #############
+                          # ##########  ################ ############
+                          ########   ###    ##    ##    ###  ########
+                          # ######  ####  # ##  # ## ## ##   ########
+                           #######   ###    ##    ##    ##   ########
+                                  ######    ##    ##    ######
+                                  ###########################
+                                   ######################## #
+                                   ###########    ###########
+
+            #########                  ########          #  ########
+            ##     ### ######  ###### ###       #######  #  ##     ## ###### #    #
+            ##     ##  ##   ## ###### ###       ##   ## ##  ##     ## ###### ##  ##
+            #########  ##   ##  #####  #######  ##   ## ##  ## ###### #####   ####
+             #######    #####  #####    #######  #####   #  #######    #####   ##
+
+                                     ######## ###  ########
+
+```
